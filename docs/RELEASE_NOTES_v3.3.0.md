@@ -12,7 +12,7 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 附件文件名 | `新知识.apk` |
+| 附件文件名 | `xinzhishi-v3.3.0.apk`（本地原文件名 `新知识.apk`；GitHub Release 附件名仅支持 ASCII，Release 界面标签显示为「新知识.apk」） |
 | 文件大小 | 13,518,255 字节 |
 | SHA-256（大写） | `93074698721F89BB99A96B2C86D95AE2CFE610E1A25C5869EDD633D3A172C831` |
 | 签名方案 | APK Signature Scheme v2 |
@@ -22,9 +22,9 @@
 校验命令示例：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 ".\新知识.apk"
+Get-FileHash -Algorithm SHA256 ".\xinzhishi-v3.3.0.apk"
 # 或 Linux/macOS
-sha256sum 新知识.apk
+sha256sum xinzhishi-v3.3.0.apk
 ```
 
 校验 SHA-256 时应得到 `93074698721F89BB99A96B2C86D95AE2CFE610E1A25C5869EDD633D3A172C831`。
@@ -82,7 +82,7 @@ sha256sum 新知识.apk
 
 ## 安装
 
-1. 在 Release 页面下载 `新知识.apk` 并核对 SHA-256。
+1. 在 Release 页面下载 `xinzhishi-v3.3.0.apk`（即 `新知识.apk`）并核对 SHA-256。
 2. 在手机文件管理器中打开 APK，按系统提示允许未知来源安装。
 3. 打开 App，从旧版本覆盖安装即可保留数据；全新安装会直接创建数据库 v9。
 

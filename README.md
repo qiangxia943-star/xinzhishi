@@ -12,9 +12,10 @@
 
 | 项目 | 值 |
 | --- | --- |
-| **直接下载** | **[新知识.apk](https://github.com/qiangxia943-star/xinzhishi/releases/download/v3.3.0/%E6%96%B0%E7%9F%A5%E8%AF%86.apk)** |
+| **直接下载** | **[xinzhishi-v3.3.0.apk](https://github.com/qiangxia943-star/xinzhishi/releases/download/v3.3.0/xinzhishi-v3.3.0.apk)**（即本地 `新知识.apk`） |
 | Release 页面 | <https://github.com/qiangxia943-star/xinzhishi/releases/tag/v3.3.0> |
 | 备用下载仓库 | <https://github.com/qiangxia943-star/xinzhishi-downloads/releases/latest> |
+| 附件文件名 | `xinzhishi-v3.3.0.apk`（GitHub Release 附件名仅支持 ASCII，Release 页面标签显示为「新知识.apk」；文件内容与本地 `新知识.apk` 完全一致） |
 | 文件大小 | **13,518,255 字节** |
 | SHA-256 | `93074698721F89BB99A96B2C86D95AE2CFE610E1A25C5869EDD633D3A172C831` |
 | 包名 / 版本 | `com.xinzhishi.app` / `3.3.0`（versionCode 22） |
@@ -24,9 +25,9 @@
 校验安装包：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 ".\新知识.apk"
+Get-FileHash -Algorithm SHA256 ".\xinzhishi-v3.3.0.apk"
 # 或 Linux / macOS
-sha256sum 新知识.apk
+sha256sum xinzhishi-v3.3.0.apk
 ```
 
 应得到 `93074698721F89BB99A96B2C86D95AE2CFE610E1A25C5869EDD633D3A172C831`。
