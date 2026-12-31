@@ -1,0 +1,83 @@
+# 本地 SDK / 机器相关配置
+local.properties
+*.local.properties
+gradle.properties.local
+.env
+*.env
+secrets.properties
+
+# Gradle / Android 构建产物与缓存
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.cxx/
+.idea/
+*.iml
+
+# 签名材料与凭据
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+signingConfig.properties
+*.idsig
+
+# 安装包与发布产物（APK 仅作为 GitHub Release 附件发布）
+*.apk
+*.aab
+*.ap_
+*.dex
+release-assets/
+dist/
+publish/
+
+# 数据库、备份与日志
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.log
+*.bak
+
+# 临时目录、历史备份与过程证据
+tmp/
+v330_backup/
+v331_backup/
+v331_work/
+v331_perf/
+v331_fixes/
+owner_*.docx
+real-wechat*.html
+real2.html
+
+# 内部过程文档与测试证据（不纳入公开仓库）
+docs/GPT_*.md
+docs/CLAUDE_*.md
+docs/GEMINI_*.md
+docs/REVIEW_*.md
+docs/V331_FIX_EVIDENCE.md
+docs/TEST_REPORT.md
+docs/DEV_NOTES.md
+docs/TASKS.md
+docs/*_SPEC.md
+docs/*_BRIEF.md
+docs/walkthrough/
+docs/ui_redesign_mockups/
+
+# 历史验收截图（仅保留 docs/screenshots/ 下精选脱敏截图）
+docs/screenshots/v*.png
+docs/screenshots/upgrade_*.png
+docs/screenshots/ui_*.png
+docs/screenshots/settings_now.png
+docs/screenshots/walkthrough_*.png
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db

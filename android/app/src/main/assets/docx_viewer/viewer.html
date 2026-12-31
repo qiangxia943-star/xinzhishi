@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src blob: data:; connect-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+  <title>Word</title>
+  <style>
+    html { color-scheme: light; background: #edf0f4; }
+    html[data-theme=dark] { background: #101625; }
+    body { margin: 0; padding: 8px; }
+    #paper .docx-wrapper { background: transparent; padding: 0; }
+    #paper section.docx { background: white; color: black; margin: 0 0 22px; }
+    @media print {
+      @page { size: A4; margin: 0; }
+      html, html[data-theme=dark] { background: white; }
+      body { padding: 0; width: 210mm; }
+      #paper { zoom: var(--print-scale, 1) !important; }
+      #paper .docx-wrapper { display: block; }
+      /* Chromium can paginate trailing padding on a separate blank sheet.
+         Keep the footer inside the page box and reserve the bottom margin via print zoom. */
+      #paper section.docx {
+        margin: 0 auto;
+        padding-bottom: 0 !important;
+        box-shadow: none;
+        break-after: page;
+      }
+      #paper section.docx > footer { margin-bottom: 0 !important; }
+      #paper section.docx:last-child { break-after: auto; }
+    }
+  </style>
+  <script defer src="/assets/jszip.min.js"></script>
+  <script defer src="/assets/docx-preview.min.js"></script>
+  <script defer src="/assets/viewer.js"></script>
+</head>
+<body><main id="paper"></main></body>
+</html>
